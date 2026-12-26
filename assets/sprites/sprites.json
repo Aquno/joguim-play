@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "resolution": 2,
+  "sprites": {
+    "anselmo-idle": {
+      "file": "anselmo-idle.webp",
+      "width": 94,
+      "height": 214,
+      "textureWidth": 188,
+      "textureHeight": 428,
+      "anchor": {
+        "x": 0.5994,
+        "y": 0.9803
+      },
+      "scale": 0.225,
+      "outline": true,
+      "padding": 4,
+      "group": "anselmo"
+    },
+    "anselmo-warm": {
+      "file": "anselmo-warm.webp",
+      "width": 94,
+      "height": 214,
+      "textureWidth": 188,
+      "textureHeight": 428,
+      "anchor": {
+        "x": 0.5994,
+        "y": 0.9803
+      },
+      "scale": 0.225,
+      "outline": true,
+      "padding": 4,
+      "group": "anselmo"
+    },
+    "author-wave": {
+      "file": "author-wave.webp",
+      "width": 114,
+      "height": 227,
+      "textureWidth": 228,
+      "textureHeight": 454,
+      "anchor": {
+        "x": 0.433,
+        "y": 0.9824
+      },
+      "scale": 0.215,
+      "outline": true,
+      "padding": 4
+    },
+    "button": {
+      "file": "button.webp",
+      "width": 38,
+      "height": 38,
+      "textureWidth": 76,
+      "textureHeight": 76,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.04,
+      "outline": false,
+      "padding": 4
+    },
+    "cat-sit": {
+      "file": "cat-sit.webp",
+      "width": 62,
+      "height": 104.5,
+      "textureWidth": 124,
+      "textureHeight": 209,
+      "anchor": {
+        "x": 0.5443,
+        "y": 0.9607
+      },
+      "scale": 0.11,
+      "outline": true,
+      "padding": 4
+    },
+    "cat-sleep": {
+      "file": "cat-sleep.webp",
+      "width": 102,
+      "height": 73,
+      "textureWidth": 204,
+      "textureHeight": 146,
+      "anchor": {
+        "x": 0.6347,
+        "y": 0.9437
+      },
+      "scale": 0.11,
+      "outline": true,
+      "padding": 4
+    },
+    "cida-idle": {
+      "file": "cida-idle.webp",
+      "width": 98.5,
+      "height": 212.5,
+      "textureWidth": 197,
+      "textureHeight": 425,
+      "anchor": {
+        "x": 0.5651,
+        "y": 0.9801
+      },
+      "scale": 0.225,
+      "outline": true,
+      "padding": 4
+    },
+    "coin": {
+      "file": "coin.webp",
+      "width": 41,
+      "height": 41,
+      "textureWidth": 82,
+      "textureHeight": 82,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.042,
+      "outline": false,
+      "padding": 4
+    },
+    "ember": {
+      "file": "ember.webp",
+      "width": 64.5,
+      "height": 60,
+      "textureWidth": 129,
+      "textureHeight": 120,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.075,
+      "outline": false,
+      "padding": 4
+    },
+    "family-hope": {
+      "file": "family-hope.webp",
+      "width": 113.5,
+      "height": 208.5,
+      "textureWidth": 227,
+      "textureHeight": 417,
+      "anchor": {
+        "x": 0.4459,
+        "y": 0.9798
+      },
+      "scale": 0.215,
+      "outline": true,
+      "padding": 4,
+      "group": "family-standing",
+      "points": {
+        "breathMother": {
+          "x": 0.5057,
+          "y": 0.1915
+        },
+        "breathChild": {
+          "x": 0.6309,
+          "y": 0.4484
+        }
+      }
+    },
+    "family-idle": {
+      "file": "family-idle.webp",
+      "width": 113.5,
+      "height": 208.5,
+      "textureWidth": 227,
+      "textureHeight": 417,
+      "anchor": {
+        "x": 0.4459,
+        "y": 0.9798
+      },
+      "scale": 0.215,
+      "outline": true,
+      "padding": 4,
+      "group": "family-standing",
+      "points": {
+        "breathMother": {
+          "x": 0.5057,
+          "y": 0.1915
+        },
+        "breathChild": {
+          "x": 0.6309,
+          "y": 0.4484
+        }
+      }
+    },
+    "family-lose-cold": {
+      "file": "family-lose-cold.webp",
+      "width": 147,
+      "height": 142,
+      "textureWidth": 294,
+      "textureHeight": 284,
+      "anchor": {
+        "x": 0.4428,
+        "y": 0.9708
+      },
+      "scale": 0.15,
+      "outline": true,
+      "padding": 4
+    },
+    "family-lose-crush": {
+      "file": "family-lose-crush.webp",
+      "width": 128.5,
+      "height": 126,
+      "textureWidth": 257,
+      "textureHeight": 252,
+      "anchor": {
+        "x": 0.5117,
+        "y": 0.9683
+      },
+      "scale": 0.15,
+      "outline": true,
+      "padding": 4
+    },
+    "family-lose-enemy": {
+      "file": "family-lose-enemy.webp",
+      "width": 155.5,
+      "height": 208.5,
+      "textureWidth": 311,
+      "textureHeight": 417,
+      "anchor": {
+        "x": 0.4917,
+        "y": 0.9808
+      },
+      "scale": 0.215,
+      "outline": true,
+      "padding": 4
+    },
+    "family-lose-fire": {
+      "file": "family-lose-fire.webp",
+      "width": 149.5,
+      "height": 208,
+      "textureWidth": 299,
+      "textureHeight": 416,
+      "anchor": {
+        "x": 0.5058,
+        "y": 0.9808
+      },
+      "scale": 0.215,
+      "outline": true,
+      "padding": 4
+    },
+    "family-rest": {
+      "file": "family-rest.webp",
+      "width": 146.5,
+      "height": 142,
+      "textureWidth": 293,
+      "textureHeight": 284,
+      "anchor": {
+        "x": 0.4862,
+        "y": 0.9718
+      },
+      "scale": 0.15,
+      "outline": true,
+      "padding": 4
+    },
+    "family-win": {
+      "file": "family-win.webp",
+      "width": 113.5,
+      "height": 208.5,
+      "textureWidth": 227,
+      "textureHeight": 417,
+      "anchor": {
+        "x": 0.4459,
+        "y": 0.9798
+      },
+      "scale": 0.215,
+      "outline": true,
+      "padding": 4,
+      "group": "family-standing"
+    },
+    "hazard-boulder": {
+      "file": "hazard-boulder.webp",
+      "width": 99.5,
+      "height": 70,
+      "textureWidth": 199,
+      "textureHeight": 140,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.1,
+      "outline": false,
+      "padding": 4
+    },
+    "ice": {
+      "file": "ice.webp",
+      "width": 282,
+      "height": 285,
+      "textureWidth": 564,
+      "textureHeight": 570,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.4,
+      "outline": false,
+      "padding": 4
+    },
+    "item-coins": {
+      "file": "item-coins.webp",
+      "width": 59,
+      "height": 45,
+      "textureWidth": 118,
+      "textureHeight": 90,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.06,
+      "outline": false,
+      "padding": 4
+    },
+    "item-firewood": {
+      "file": "item-firewood.webp",
+      "width": 106.5,
+      "height": 80.5,
+      "textureWidth": 213,
+      "textureHeight": 161,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.125,
+      "outline": false,
+      "padding": 4
+    },
+    "item-matches": {
+      "file": "item-matches.webp",
+      "width": 86.5,
+      "height": 59.5,
+      "textureWidth": 173,
+      "textureHeight": 119,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.095,
+      "outline": false,
+      "padding": 4
+    },
+    "otavio-down": {
+      "file": "otavio-down.webp",
+      "width": 68.5,
+      "height": 212.5,
+      "textureWidth": 137,
+      "textureHeight": 425,
+      "anchor": {
+        "x": 0.5509,
+        "y": 0.9801
+      },
+      "scale": 0.225,
+      "outline": true,
+      "padding": 4,
+      "group": "otavio"
+    },
+    "otavio-gate": {
+      "file": "otavio-gate.webp",
+      "width": 68.5,
+      "height": 212.5,
+      "textureWidth": 137,
+      "textureHeight": 425,
+      "anchor": {
+        "x": 0.5509,
+        "y": 0.9801
+      },
+      "scale": 0.225,
+      "outline": true,
+      "padding": 4,
+      "group": "otavio"
+    },
+    "owl": {
+      "file": "owl.webp",
+      "width": 52.5,
+      "height": 75.5,
+      "textureWidth": 105,
+      "textureHeight": 151,
+      "anchor": {
+        "x": 0.5782,
+        "y": 0.947
+      },
+      "scale": 0.08,
+      "outline": true,
+      "padding": 4
+    },
+    "pin": {
+      "file": "pin.webp",
+      "width": 266.5,
+      "height": 73,
+      "textureWidth": 533,
+      "textureHeight": 146,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scale": 0.28,
+      "outline": false,
+      "padding": 4,
+      "slices": {
+        "tip": {
+          "x": 0,
+          "width": 50,
+          "y": 53,
+          "height": 40
+        },
+        "shaft": {
+          "x": 50,
+          "width": 322,
+          "y": 53,
+          "height": 40
+        },
+        "ring": {
+          "x": 372,
+          "width": 161,
+          "y": 0,
+          "height": 146
+        }
+      }
+    },
+    "spider": {
+      "file": "spider.webp",
+      "width": 118,
+      "height": 85,
+      "textureWidth": 236,
+      "textureHeight": 170,
+      "anchor": {
+        "x": 0.5503,
+        "y": 0.9515
+      },
+      "scale": 0.12,
+      "outline": true,
+      "padding": 4
+    },
+    "spider-burnt": {
+      "file": "spider-burnt.webp",
+      "width": 118,
+      "height": 85.5,
+      "textureWidth": 236,
+      "textureHeight": 171,
+      "anchor": {
+        "x": 0.5503,
+        "y": 0.9518
+      },
+      "scale": 0.12,
+      "outline": true,
+      "padding": 4
+    },
+    "wolf": {
+      "file": "wolf.webp",
+      "width": 92,
+      "height": 73,
+      "textureWidth": 184,
+      "textureHeight": 146,
+      "anchor": {
+        "x": 0.5386,
+        "y": 0.9438
+      },
+      "scale": 0.1,
+      "outline": true,
+      "padding": 4
+    },
+    "wolf-skeleton": {
+      "file": "wolf-skeleton.webp",
+      "width": 91,
+      "height": 72.5,
+      "textureWidth": 182,
+      "textureHeight": 145,
+      "anchor": {
+        "x": 0.5363,
+        "y": 0.9434
+      },
+      "scale": 0.1,
+      "outline": true,
+      "padding": 4
+    }
+  },
+  "textures": {
+    "wall-stone": {
+      "file": "wall-stone.webp",
+      "tile": 256
+    },
+    "wall-wood": {
+      "file": "wall-wood.webp",
+      "tile": 256
+    }
+  },
+  "backgrounds": {
+    "attic-restored": {
+      "file": "attic-restored.webp",
+      "blurred": "attic-restored-blur.webp"
+    },
+    "attic-ruined": {
+      "file": "attic-ruined.webp",
+      "blurred": "attic-ruined-blur.webp"
+    },
+    "bathroom-restored": {
+      "file": "bathroom-restored.webp",
+      "blurred": "bathroom-restored-blur.webp"
+    },
+    "bathroom-ruined": {
+      "file": "bathroom-ruined.webp",
+      "blurred": "bathroom-ruined-blur.webp"
+    },
+    "bedroom-restored": {
+      "file": "bedroom-restored.webp",
+      "blurred": "bedroom-restored-blur.webp"
+    },
+    "bedroom-ruined": {
+      "file": "bedroom-ruined.webp",
+      "blurred": "bedroom-ruined-blur.webp"
+    },
+    "cellar-restored": {
+      "file": "cellar-restored.webp",
+      "blurred": "cellar-restored-blur.webp"
+    },
+    "cellar-ruined": {
+      "file": "cellar-ruined.webp",
+      "blurred": "cellar-ruined-blur.webp"
+    },
+    "facade-restored-unlit": {
+      "file": "facade-restored-unlit.webp",
+      "blurred": "facade-restored-unlit-blur.webp"
+    },
+    "facade-restored": {
+      "file": "facade-restored.webp",
+      "blurred": "facade-restored-blur.webp"
+    },
+    "facade-ruined": {
+      "file": "facade-ruined.webp",
+      "blurred": "facade-ruined-blur.webp"
+    },
+    "garden-restored": {
+      "file": "garden-restored.webp",
+      "blurred": "garden-restored-blur.webp"
+    },
+    "garden-ruined": {
+      "file": "garden-ruined.webp",
+      "blurred": "garden-ruined-blur.webp"
+    },
+    "kitchen-restored": {
+      "file": "kitchen-restored.webp",
+      "blurred": "kitchen-restored-blur.webp"
+    },
+    "kitchen-ruined": {
+      "file": "kitchen-ruined.webp",
+      "blurred": "kitchen-ruined-blur.webp"
+    },
+    "living-restored-norug": {
+      "file": "living-restored-norug.webp",
+      "blurred": "living-restored-norug-blur.webp"
+    },
+    "living-restored": {
+      "file": "living-restored.webp",
+      "blurred": "living-restored-blur.webp"
+    },
+    "living-ruined": {
+      "file": "living-ruined.webp",
+      "blurred": "living-ruined-blur.webp"
+    }
+  }
+}
